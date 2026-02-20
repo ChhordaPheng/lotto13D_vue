@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "id_transaction": 74765,
+    "remark": "lotto",
+    "date": "2024-08-15",
+    "incomes": [
+      {
+        "money": 4000,
+        "currency": "khr"
+      }
+    ],
+    "benefits": [
+      {
+        "money": 4000,
+        "currency": "khr"
+      }
+    ],
+    "win_loses": [
+      {
+        "money": 4000,
+        "currency": "khr"
+      }
+    ],
+    "comms": [
+      {
+        "money": 0,
+        "currency": "khr"
+      }
+    ],
+    "balances": [
+      {
+        "money": 4000,
+        "currency": "khr"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "id_transaction": 6963,
+    "remark": "lotto",
+    "date": "2024-08-14",
+    "incomes": [
+      {
+        "money": 14000,
+        "currency": "khr"
+      }
+    ],
+    "benefits": [
+      {
+        "money": 14000,
+        "currency": "khr"
+      }
+    ],
+    "win_loses": [
+      {
+        "money": -14000,
+        "currency": "khr"
+      }
+    ],
+    "comms": [
+      {
+        "money": 0,
+        "currency": "khr"
+      }
+    ],
+    "balances": [
+      {
+        "money": -14000,
+        "currency": "khr"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "id_transaction": 74765,
+    "remark": "lotto",
+    "date": "2024-08-13",
+    "incomes": [
+      {
+        "money": 9000,
+        "currency": "khr"
+      }
+    ],
+    "benefits": [
+      {
+        "money": 9000,
+        "currency": "khr"
+      }
+    ],
+    "win_loses": [
+      {
+        "money": 3000,
+        "currency": "khr"
+      }
+    ],
+    "comms": [
+      {
+        "money": 0,
+        "currency": "khr"
+      }
+    ],
+    "balances": [
+      {
+        "money": 3000,
+        "currency": "khr"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "id_transaction": 57997,
+    "remark": "Keno-Jackpo",
+    "date": "2024-08-12",
+    "incomes": [
+      {
+        "money": 1000,
+        "currency": "khr"
+      }
+    ],
+    "benefits": [
+      {
+        "money": 1000,
+        "currency": "khr"
+      }
+    ],
+    "win_loses": [
+      {
+        "money": 3000,
+        "currency": "khr"
+      }
+    ],
+    "comms": [
+      {
+        "money": 0,
+        "currency": "khr"
+      }
+    ],
+    "balances": [
+      {
+        "money": 3000,
+        "currency": "khr"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "id_transaction": 46224,
+    "remark": "lotto",
+    "date": "2024-08-10",
+    "incomes": [
+      {
+        "money": 10000,
+        "currency": "khr"
+      }
+    ],
+    "benefits": [
+      {
+        "money": 10000,
+        "currency": "khr"
+      }
+    ],
+    "win_loses": [
+      {
+        "money": -10000,
+        "currency": "khr"
+      }
+    ],
+    "comms": [
+      {
+        "money": 0,
+        "currency": "khr"
+      }
+    ],
+    "balances": [
+      {
+        "money": -10000,
+        "currency": "khr"
+      }
+    ]
+  }
+]

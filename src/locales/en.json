@@ -1,0 +1,84 @@
+{
+    "login": {
+        "username": "Username",
+        "password": "Pasword",
+        "signin": "sign in"
+    },
+    "sideBar": {
+        "roulette": "Roulette 13D",
+        "keno": "Keno",
+        "cockFight": "Cock Fight"
+    },
+    "menu": {
+        "home": "Home",
+        "roulette": "Roulette 13D",
+        "transaction": "Transactions",
+        "statement": "Statements",
+        "results": "Results",
+        "setting": "Settings",
+        "notification": "Notifications",
+        "fullScreen": "Full Screen"
+    },
+    "betInvoice": {
+        "invoice": "Bet Invoice",
+        "outStanding": "Outstanding",
+        "recentOrder": "Reccent Order",
+        "lastGame": "Last Game"
+    },
+    "color": {
+        "black": "black",
+        "red": "red",
+        "green": "green",
+        "zero": "Zero"
+    },
+    "button": {
+        "repeat": "Repeat",
+        "cancel": "Cancel",
+        "submit": "Submit",
+        "even": "Even",
+        "odd": "ODD",
+        "today": "Today",
+        "yesterday": "Yesterday",
+        "week": "Week",
+        "date": "Date"
+    },
+    "line": {
+        "lineA": "Line A",
+        "lineB": "Line B",
+        "LineC": "Line C"
+    },
+    "transactionMenu": {
+        "no": "No",
+        "transactionNo": "Transaction No",
+        "remark": "Remark",
+        "operateTime": "Operate Time",
+        "Tournover": "Tournover",
+        "ValidTournover": "Valid Tournover",
+        "winLost": "Net W/L",
+        "commission": "Comm",
+        "balance": "Balance"
+    },
+    "statementMenu": {
+        "no": "No",
+        "roundingNo": "Rounding No",
+        "loginID": "Login ID",
+        "account": "Account",
+        "game": "Game",
+        "currency": "Currency",
+        "bet": "Bet",
+        "validBet": "Valid Bet",
+        "commission": "Commission",
+        "result": "Result",
+        "winLost": "Win/Lost"
+    },
+    "result": {
+        "no": "No",
+        "roundingNo": "Rounding No",
+        "date": "Date",
+        "result": "Result",
+        "redBlack": "Red/Black",
+        "oddEven": "Odd/Even",
+        "column": "Column",
+        "playing": "Playing"
+    }
+}
